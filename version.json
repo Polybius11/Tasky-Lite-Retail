@@ -1,7 +1,7 @@
 {
-    "version":  "1.17.12",
-    "url":  "https://github.com/Polybius11/Tasky-Lite-Retail/releases/download/v1.17.12/Tasky-lite-Setup-1.17.12.exe",
-    "sha256":  "8ac637f91b37a49b9e631ec417a43e25e7e6c6f2df4b2575a2ea955430c44255",
-    "size":  87482442,
-    "notes":  "Offline shown the same way everywhere, Excel and web page buttons in every tool, Diagnostic Reader and Job Check reports follow their screens, \u0027no sticker\u0027 flag in SensorView Plus, Checklist punch list without a wiring diagram, fixes. See Patch notes in Options."
+    "version":  "1.17.14",
+    "url":  "https://github.com/Polybius11/Tasky-Lite-Retail/releases/download/v1.17.14/Tasky-lite-Setup-1.17.14.exe",
+    "sha256":  "a0ffb923ea8a6fe7eea31c18a0e6e8824a91d18caa8bf33c5f1a5f0094bd1e33",
+    "size":  87514261,
+    "notes":  "Job sites: one jobsite list for every tool, a folder per jobsite with a copy of every file you open and each tool\u0027s saved files (no Save dialog), Recycle Bin or keep files on delete; scan PDFs show whole riser pages and start with a cover page; updated How to use PDF; fixes. See Patch notes in Options."
 }
