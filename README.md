@@ -28,7 +28,7 @@ For pricing and keys: **TaskyLite@proton.me**
 
 ## License
 
-Copyright (c) 2026 Tasky lite. All rights reserved.
+Copyright (c) 2026 Jeffrey Tasky. All rights reserved. Tasky lite is the intellectual property of Jeffrey Tasky.
 Tasky lite is commercial software. It is not open source: you may not copy, redistribute, resell or modify it.
 See [LICENSE.txt](LICENSE.txt) for the full terms.
 
