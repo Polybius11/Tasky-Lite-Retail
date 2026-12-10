@@ -1,6 +1,8 @@
 TASKY LITE - END USER LICENSE AGREEMENT
 
-Copyright (c) 2026 Tasky lite. All rights reserved.
+Copyright (c) 2026 Jeffrey Tasky. All rights reserved.
+
+Tasky lite is the intellectual property of Jeffrey Tasky.
 
 Please read this agreement. By installing or using Tasky lite you agree to it.
 If you do not agree, do not install or use Tasky lite.
@@ -19,7 +21,7 @@ Tasky lite is licensed, not sold. You may install and use it under these terms:
 - Remove copyright or other notices.
 
 3. OWNERSHIP
-Tasky lite, its code, design, documents and updates belong to its owner. All
+Tasky lite, its code, design, documents and updates belong to Jeffrey Tasky. All
 rights not given to you in this agreement are reserved.
 
 4. YOUR FILES AND WHAT IS SENT
@@ -45,7 +47,7 @@ punch lists, matches, reports and AI results are aids to your work and can be
 wrong. Check them against the job, the drawings and the devices.
 
 7. LIMITATION OF LIABILITY
-To the fullest extent the law allows, the owner of Tasky lite is not liable for
+To the fullest extent the law allows, Jeffrey Tasky is not liable for
 any indirect, incidental or consequential damages, lost data, downtime, rework or
 lost profit from using or not being able to use Tasky lite. Total liability is
 limited to the amount you paid for your license.
