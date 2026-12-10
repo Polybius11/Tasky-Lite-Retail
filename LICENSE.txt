@@ -1,0 +1,63 @@
+TASKY LITE - END USER LICENSE AGREEMENT
+
+Copyright (c) 2026 Tasky lite. All rights reserved.
+
+Please read this agreement. By installing or using Tasky lite you agree to it.
+If you do not agree, do not install or use Tasky lite.
+
+1. LICENSE
+Tasky lite is licensed, not sold. You may install and use it under these terms:
+- Trial: 14 days on each PC, started from inside the program.
+- License key: each key may be activated on up to 2 PCs. A key is for the person
+  or company it was issued to.
+
+2. WHAT YOU MAY NOT DO
+- Copy, share, rent, resell, sublicense or give away Tasky lite or a license key.
+- Remove, bypass or tamper with the trial or license check.
+- Reverse engineer, decompile, unpack or modify the program files, except where
+  the law allows it in spite of this term.
+- Remove copyright or other notices.
+
+3. OWNERSHIP
+Tasky lite, its code, design, documents and updates belong to its owner. All
+rights not given to you in this agreement are reserved.
+
+4. YOUR FILES AND WHAT IS SENT
+The jobsites, databases, drawings and photos you open stay on your computer.
+Tasky lite only sends information over the internet in these cases:
+- Starting a trial or activating a key: your name, company, the key (if any) and
+  a PC ID (a code made from Windows' machine ID) go to the Tasky lite license
+  server. After activation the program does not check again.
+- Update checks contact GitHub.
+- If you link your own Claude or ChatGPT key, the text, photos or files you choose
+  to send go to that AI provider under that provider's terms.
+- The built-in SensorView browser connects to the SensorView system you open.
+
+5. SENSORVIEW FILES
+Tasky lite can write labels into SensorView database backups (labels only, never
+settings) and can change SensorView's own options files (it makes a backup first).
+Keep your original files and check the results before you put anything on a live
+system. You are responsible for what is loaded into a live system.
+
+6. NO WARRANTY
+Tasky lite is provided "AS IS", without warranty of any kind. Labels, checklists,
+punch lists, matches, reports and AI results are aids to your work and can be
+wrong. Check them against the job, the drawings and the devices.
+
+7. LIMITATION OF LIABILITY
+To the fullest extent the law allows, the owner of Tasky lite is not liable for
+any indirect, incidental or consequential damages, lost data, downtime, rework or
+lost profit from using or not being able to use Tasky lite. Total liability is
+limited to the amount you paid for your license.
+
+8. ENDING THIS AGREEMENT
+This agreement ends automatically if you break it. You must then stop using
+Tasky lite and delete it.
+
+9. TRADEMARKS
+nLight, SensorView, Fresco and ECLYPSE are trademarks of Acuity Brands, Inc.
+Tasky lite is not affiliated with or endorsed by Acuity Brands. Claude and
+ChatGPT are trademarks of their owners.
+
+10. CONTACT
+TaskyLite@proton.me

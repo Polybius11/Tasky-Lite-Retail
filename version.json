@@ -1,7 +1,7 @@
 {
-    "version":  "1.17.11",
-    "url":  "https://github.com/Polybius11/Tasky-Lite-Retail/releases/download/v1.17.11/Tasky-lite-Setup-1.17.11.exe",
-    "sha256":  "7ebce69f97a98522c20a81f40100c66cb4765560ae33c1043aa2ae014cbde8fc",
-    "size":  87446520,
-    "notes":  "License keys are activated online once (2 PCs per key), trial recorded per PC, new support email, nLight AIR stickers, wrong-type scan warning, fixes. See Patch notes in Options."
+    "version":  "1.17.12",
+    "url":  "https://github.com/Polybius11/Tasky-Lite-Retail/releases/download/v1.17.12/Tasky-lite-Setup-1.17.12.exe",
+    "sha256":  "8ac637f91b37a49b9e631ec417a43e25e7e6c6f2df4b2575a2ea955430c44255",
+    "size":  87482442,
+    "notes":  "Offline shown the same way everywhere, Excel and web page buttons in every tool, Diagnostic Reader and Job Check reports follow their screens, \u0027no sticker\u0027 flag in SensorView Plus, Checklist punch list without a wiring diagram, fixes. See Patch notes in Options."
 }
