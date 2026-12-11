@@ -1,7 +1,7 @@
 {
-    "version":  "1.17.15",
-    "url":  "https://github.com/Polybius11/Tasky-Lite-Retail/releases/download/v1.17.15/Tasky-lite-Setup-1.17.15.exe",
-    "sha256":  "cfaee49ab3397439b72c0ec8cd741bdfdecfd4b673b17e9a6738b2b5d1094e7e",
-    "size":  87514111,
-    "notes":  "Job sites: one jobsite list for every tool, a folder per jobsite with a copy of every file you open and each tool\u0027s saved files (no Save dialog), Recycle Bin or keep files on delete; scan PDFs show whole riser pages and start with a cover page; updated How to use PDF and help tips; fixes. See Patch notes in Options."
+    "version":  "1.17.16",
+    "url":  "https://github.com/Polybius11/Tasky-Lite-Retail/releases/download/v1.17.16/Tasky-lite-Setup-1.17.16.exe",
+    "sha256":  "c6cd6ac704e147a011c04cae6234fbbf4f7825949a374277cd5e7e59feca5344",
+    "size":  87512087,
+    "notes":  "Tasky Scan checks device status from the Eclypse (online / offline / not found) with Wi-Fi steps and a short how-to guide; SensorView labels are written so SensorView sends them to the devices after a restore; punch lists drop the start-here notes. See Patch notes in Options."
 }
