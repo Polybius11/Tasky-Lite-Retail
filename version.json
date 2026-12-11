@@ -1,7 +1,7 @@
 {
-    "version":  "1.17.16",
-    "url":  "https://github.com/Polybius11/Tasky-Lite-Retail/releases/download/v1.17.16/Tasky-lite-Setup-1.17.16.exe",
-    "sha256":  "c6cd6ac704e147a011c04cae6234fbbf4f7825949a374277cd5e7e59feca5344",
-    "size":  87512087,
-    "notes":  "Tasky Scan checks device status from the Eclypse (online / offline / not found) with Wi-Fi steps and a short how-to guide; SensorView labels are written so SensorView sends them to the devices after a restore; punch lists drop the start-here notes. See Patch notes in Options."
+    "version":  "1.17.17",
+    "url":  "https://github.com/Polybius11/Tasky-Lite-Retail/releases/download/v1.17.17/Tasky-lite-Setup-1.17.17.exe",
+    "sha256":  "f7419c08a12ced598a120f3d7cdf331f3b3f9bf2b4e22a39d2bd369f3e0f825f",
+    "size":  87512385,
+    "notes":  "Tasky Scan: a share menu with the punch list (Excel or web page) and a SensorView database file (.svdb) made from the Eclypse\u0027s own lists; Paste .xml with steps; beeps only, no vibration. See Patch notes in Options."
 }
