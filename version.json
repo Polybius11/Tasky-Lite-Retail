@@ -1,7 +1,7 @@
 {
-    "version":  "1.17.17",
-    "url":  "https://github.com/Polybius11/Tasky-Lite-Retail/releases/download/v1.17.17/Tasky-lite-Setup-1.17.17.exe",
-    "sha256":  "f7419c08a12ced598a120f3d7cdf331f3b3f9bf2b4e22a39d2bd369f3e0f825f",
-    "size":  87512385,
-    "notes":  "Tasky Scan: a share menu with the punch list (Excel or web page) and a SensorView database file (.svdb) made from the Eclypse\u0027s own lists; Paste .xml with steps; beeps only, no vibration. See Patch notes in Options."
+    "version":  "1.17.18",
+    "url":  "https://github.com/Polybius11/Tasky-Lite-Retail/releases/download/v1.17.18/Tasky-lite-Setup-1.17.18.exe",
+    "sha256":  "47f009c40556c6975deeba10965895256e95200c6ec6e6a499b2798287202c22",
+    "size":  87517938,
+    "notes":  "Tasky Scan: a + button makes a blank job for jobs with no wiring diagram (Eclypses, bridges, ports and devices added by hand, riser drawn as you go); Rename in each job\u0027s gear changes the name shown in the app. See Patch notes in Options."
 }
