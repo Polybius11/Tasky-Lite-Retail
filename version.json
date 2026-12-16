@@ -1,7 +1,7 @@
 {
-    "version":  "1.17.18",
-    "url":  "https://github.com/Polybius11/Tasky-Lite-Retail/releases/download/v1.17.18/Tasky-lite-Setup-1.17.18.exe",
-    "sha256":  "47f009c40556c6975deeba10965895256e95200c6ec6e6a499b2798287202c22",
-    "size":  87517938,
-    "notes":  "Tasky Scan: a + button makes a blank job for jobs with no wiring diagram (Eclypses, bridges, ports and devices added by hand, riser drawn as you go); Rename in each job\u0027s gear changes the name shown in the app. See Patch notes in Options."
+    "version": "1.17.19",
+    "url": "https://github.com/Polybius11/Tasky-Lite-Retail/releases/download/v1.17.19/Tasky-lite-Setup-1.17.19.exe",
+    "sha256": "fe774b33d26f551d3e32ff3b9396fbba03a6b89593ac629d752f507a4e1d3853",
+    "size": 87501169,
+    "notes": "Tasky Scan: the punch list web page lets the contractor mark devices Fixed with a note and send the fixes back; Tasky Scan shows them until the next Eclypse check. SensorView Plus is now called Database Labeler. New simple device pictures on the Sticker Sheet Form. See Patch notes in Options."
 }
