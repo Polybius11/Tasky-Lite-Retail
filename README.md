@@ -8,7 +8,7 @@ One Windows app for sticker sheets, SensorView labels, punch lists, diagnostics,
 **[Download the latest version](https://github.com/Polybius11/Tasky-Lite-Retail/releases/latest)**: under *Assets*, click `Tasky-lite-Setup-<version>.exe`.
 
 - Windows 10 or 11, 64-bit.
-- Internet is needed the first time you open it (to start the trial or activate a key). After that it works offline.
+- Free: no trial, license key or sign-up. Works offline.
 - The installer isn't code-signed yet, so Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**.
 
 ## What's in it
@@ -21,15 +21,10 @@ One Windows app for sticker sheets, SensorView labels, punch lists, diagnostics,
 - **Barcode scanner**: scan stickers onto the riser with a USB scanner. Works with **Tasky Scan**, the free phone app: https://polybius11.github.io/tasky-scan/
 - **Fresco Project Builder**: edit Fresco projects (hardware, zones, groups, channels) or fill them from a spreadsheet.
 
-## Trial and license
-
-14-day free trial on each PC. After that a license key is needed; each key works on 2 PCs.
-For pricing and keys: **TaskyLite@proton.me**
-
 ## License
 
 Copyright (c) 2026 Jeffrey Tasky. All rights reserved. Tasky lite is the intellectual property of Jeffrey Tasky.
-Tasky lite is commercial software. It is not open source: you may not copy, redistribute, resell or modify it.
+Tasky lite is free to use. It is not open source: you may not sell, modify or sublicense it.
 See [LICENSE.txt](LICENSE.txt) for the full terms.
 
 nLight, SensorView, Fresco and ECLYPSE are trademarks of Acuity Brands, Inc.
