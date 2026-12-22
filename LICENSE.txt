@@ -8,14 +8,13 @@ Please read this agreement. By installing or using Tasky lite you agree to it.
 If you do not agree, do not install or use Tasky lite.
 
 1. LICENSE
-Tasky lite is licensed, not sold. You may install and use it under these terms:
-- Trial: 14 days on each PC, started from inside the program.
-- License key: each key may be activated on up to 2 PCs. A key is for the person
-  or company it was issued to.
+Tasky lite is free. It is licensed, not sold. You may install it on as many PCs
+as you like and use it for your own work and your company's work, at no charge.
+There is no trial, license key or activation.
 
 2. WHAT YOU MAY NOT DO
-- Copy, share, rent, resell, sublicense or give away Tasky lite or a license key.
-- Remove, bypass or tamper with the trial or license check.
+- Sell, rent, sublicense or charge for Tasky lite, or bundle it with something
+  you sell.
 - Reverse engineer, decompile, unpack or modify the program files, except where
   the law allows it in spite of this term.
 - Remove copyright or other notices.
@@ -27,9 +26,6 @@ rights not given to you in this agreement are reserved.
 4. YOUR FILES AND WHAT IS SENT
 The jobsites, databases, drawings and photos you open stay on your computer.
 Tasky lite only sends information over the internet in these cases:
-- Starting a trial or activating a key: your name, company, the key (if any) and
-  a PC ID (a code made from Windows' machine ID) go to the Tasky lite license
-  server. After activation the program does not check again.
 - Update checks contact GitHub.
 - If you link your own Claude or ChatGPT key, the text, photos or files you choose
   to send go to that AI provider under that provider's terms.
@@ -49,8 +45,9 @@ wrong. Check them against the job, the drawings and the devices.
 7. LIMITATION OF LIABILITY
 To the fullest extent the law allows, Jeffrey Tasky is not liable for
 any indirect, incidental or consequential damages, lost data, downtime, rework or
-lost profit from using or not being able to use Tasky lite. Total liability is
-limited to the amount you paid for your license.
+lost profit from using or not being able to use Tasky lite. Tasky lite is given
+free of charge, and to the fullest extent the law allows Jeffrey Tasky's total
+liability is zero.
 
 8. ENDING THIS AGREEMENT
 This agreement ends automatically if you break it. You must then stop using
@@ -61,5 +58,33 @@ nLight, SensorView, Fresco and ECLYPSE are trademarks of Acuity Brands, Inc.
 Tasky lite is not affiliated with or endorsed by Acuity Brands. Claude and
 ChatGPT are trademarks of their owners.
 
-10. CONTACT
+10. THIRD-PARTY SOFTWARE
+Tasky lite includes software made by others, each under its own license:
+- Electron, Copyright Electron contributors and GitHub Inc., MIT License
+  https://github.com/electron/electron
+  Its license is installed as LICENSE.electron.txt, and Chromium's licenses as
+  LICENSES.chromium.html, in the Tasky lite folder.
+- pdf.js, Copyright Mozilla Foundation, Apache License 2.0
+  https://github.com/mozilla/pdf.js
+- jsPDF, Copyright James Hall and contributors, MIT License
+  https://github.com/parallax/jsPDF
+- JSZip, Copyright Stuart Knightley and contributors, MIT License (dual MIT / GPLv3,
+  used under MIT)  https://github.com/Stuk/jszip
+- ZXing for JavaScript, MIT License (a port of ZXing, Apache License 2.0)
+  https://github.com/zxing-js/library
+- SheetJS Community Edition (xlsx), Copyright SheetJS LLC, Apache License 2.0
+  https://github.com/SheetJS/sheetjs
+- 7-Zip (7z-wasm), Copyright Igor Pavlov, GNU LGPL 2.1 with the unRAR restriction
+  https://www.7-zip.org  (library source: https://github.com/use-strict/7z-wasm).
+  It is a separate file (pages/lib/7zz-wasm.js) that can be replaced.
+- mdb-reader, Copyright Andi Paetzold, MIT License
+  https://github.com/andipaetzold/mdb-reader
+- buffer, ieee754, base64-js, events, util, stream-browserify, string_decoder
+  (MIT or BSD-3-Clause)
+- Fonts: Barlow, Source Sans 3 and JetBrains Mono, SIL Open Font License 1.1
+  https://openfontlicense.org
+These terms do not change the licenses of that software. Their full license texts
+are at the addresses above.
+
+11. CONTACT
 TaskyLite@proton.me
