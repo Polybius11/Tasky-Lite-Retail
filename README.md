@@ -18,7 +18,7 @@ One Windows app for sticker sheets, SensorView labels, punch lists, diagnostics,
 - **Database Labeler**: labels SensorView database backups from the wiring diagram and sticker sheets (labels only, never settings), with punch lists and the scanned wiring diagram marked online / offline.
 - **nLight Diagnostic Reader**: reads SensorView diagnostic archives (.svdo) and explains what's wrong in plain language.
 - **Job Check**: punch list of label, zone, settings and firmware problems, plus a closeout package for turnover.
-- **Barcode scanner**: scan stickers onto the riser with a USB scanner. Works with **Tasky Scan**, the free phone app: https://polybius11.github.io/tasky-scan/
+- **Barcode scanner**: scan stickers onto the riser with a USB scanner. Works with **Tasky Scan**, the free phone app (App Store: search Tasky Scan).
 - **Fresco Project Builder**: edit Fresco projects (hardware, zones, groups, channels) or fill them from a spreadsheet.
 
 ## License
