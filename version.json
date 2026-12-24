@@ -1,7 +1,7 @@
 {
-    "version": "1.17.22",
-    "url": "https://github.com/Polybius11/Tasky-Lite-Retail/releases/download/v1.17.22/Tasky-lite-Setup-1.17.22.exe",
-    "sha256": "b8c9fbd0558fa4a7d233ddabc1407af68562dd8dfb088b230c7a451226f53755",
-    "size": 128085009,
-    "notes": "Tasky lite is free (no license key). Home has a Recent files list, Ctrl+Z undoes changes with no questions, Save menus list every file, the SensorView browser works like Chrome (tabs, find, bookmarks bar), and Excel files are smaller with print headers. See Patch notes in Options."
+    "version": "1.17.23",
+    "url": "https://github.com/Polybius11/Tasky-Lite-Retail/releases/download/v1.17.23/Tasky-lite-Setup-1.17.23.exe",
+    "sha256": "7904a80c427500cd41bf4d55e31d75c10861a5715248b1b730abca78074e4b95",
+    "size": 128085470,
+    "notes": "Tasky Scan PDF: the cover and device table pages are the same size as the drawing pages, and the cover has one QR code (Get Tasky Scan). See Patch notes in Options."
 }
